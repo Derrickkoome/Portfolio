@@ -154,24 +154,24 @@ section h2 {
 }
 
 .skills-list {
-  display: flex;
-  flex-wrap: wrap;
+  display: float;
+  flex-wrap: wrap-reverse;
   justify-content: center;
   gap: 15px;
+  border-radius: 0%;
 }
 
 .skills-list span {
   background: white;
   color: black;
-  padding: 10px 20px;
-  border-radius: 25px;
-  font-weight: bold;
-  box-shadow: 0 3px 10px rgba(255,215,0,0.4);
+  padding: 10px 15px;
+  border-radius: 5px;
+  font-weight: bolder;
 }
 
 #contact p {
   text-align: center;
-  margin: 10px 0;
+  margin: 10px 15px;
   font-size: 1.1em;
 }
 
@@ -183,7 +183,7 @@ section h2 {
 
 #contact a:hover {
   text-decoration: underline;
-  color: white;
+  color: grey;
 }
 
 footer {
@@ -194,3 +194,4 @@ footer {
   margin-top: 40px;
   border-top: 1px solid gold;
 }
+
