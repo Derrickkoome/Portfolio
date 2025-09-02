@@ -1,0 +1,196 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: white;
+  background: white;
+}
+
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: black;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  z-index: 1000;
+  border-bottom: 1px solid gold;
+}
+
+nav .logo {
+  font-size: 1.5em;
+  font-weight: bold;
+  color: white;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: white;
+}
+
+.hero {
+  height: 100vh;
+  background: linear-gradient(to right, #111, #000);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding-top: 60px;
+}
+
+.hero img {
+  width: 140px;
+  height: 160px;
+  border-radius: 30%;
+  border: 5px solid white;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 15px white rgba(0,0,0,0.3);
+}
+
+.hero h1 {
+  font-size: 2.8em;
+  color: white;
+}
+
+.hero h1 span {
+  color: white;
+}
+
+.hero h2 {
+  color: white;
+}
+
+.hero .tagline {
+  font-size: 1.2em;
+  color: white;
+  margin: 10px 0 20px;
+}
+
+.cta-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.btn {
+  background: white;
+  color: black;
+  padding: 10px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: white;
+  color: black;
+}
+
+.btn-alt {
+  background: transparent;
+  border: 2px solid white;
+  color: white;
+}
+
+.btn-alt:hover {
+  background: white;
+  color: black;
+}
+
+section {
+  max-width: 1000px;
+  margin: 80px auto;
+  padding: 40px;
+  background: #111;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(255,215,0,0.2);
+}
+
+section h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: white;
+  font-size: 2em;
+}
+
+.funfacts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.fact-card {
+  background: #222;
+  padding: 20px;
+  border-radius: 12px;
+  color: white;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.fact-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(255,215,0,0.4);
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+.skills-list span {
+  background: white;
+  color: black;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-weight: bold;
+  box-shadow: 0 3px 10px rgba(255,215,0,0.4);
+}
+
+#contact p {
+  text-align: center;
+  margin: 10px 0;
+  font-size: 1.1em;
+}
+
+#contact a {
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+#contact a:hover {
+  text-decoration: underline;
+  color: white;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #000;
+  color: gold;
+  margin-top: 40px;
+  border-top: 1px solid gold;
+}
